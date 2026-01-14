@@ -26,7 +26,7 @@ public class MyDataRestConfig implements RepositoryRestConfigurer {
     private void exposeIds(RepositoryRestConfiguration config) {
 
         // get all entity classes from the entity manager
-        Set<EntityType<?>> entities = entityManager.getMetamodel().getEntities();
+        //Set<EntityType<?>> entities = entityManager.getMetamodel().getEntities();
 
         // create an array for the entity types
         List<Class> entityClasses = new ArrayList<>();
