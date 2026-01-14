@@ -32,9 +32,9 @@ public class MyDataRestConfig implements RepositoryRestConfigurer {
         List<Class> entityClasses = new ArrayList<>();
 
         // get entity types for entities
-        for (EntityType tempEntityType : entities) {
+       /* for (EntityType tempEntityType : entities) {
             entityClasses.add(tempEntityType.getJavaType());
-        }
+        }*/
 
         // expose ids for domain types
         Class[] domainTypes = entityClasses.toArray(new Class[0]);
